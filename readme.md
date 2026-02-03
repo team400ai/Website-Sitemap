@@ -1,0 +1,173 @@
+# Team 400 Website Sitemap
+
+## Main Pages
+- [/](https://team400.ai/) - Homepage
+- [/about](https://team400.ai/about)
+- [/contact](https://team400.ai/contact)
+- [/services](https://team400.ai/services)
+- [/case-studies](https://team400.ai/case-studies)
+
+## Business AI
+- [/business-ai](https://team400.ai/business-ai)
+- [/business-ai/strategy](https://team400.ai/business-ai/strategy)
+- [/business-ai/training](https://team400.ai/business-ai/training)
+- [/business-ai/ai-workspaces](https://team400.ai/business-ai/ai-workspaces)
+- [/business-ai/agentic-automations](https://team400.ai/business-ai/agentic-automations)
+- [/business-ai/disruptive-ai-product](https://team400.ai/business-ai/disruptive-ai-product)
+- [/customai](https://team400.ai/customai)
+
+## Solutions
+- [/solutions](https://team400.ai/solutions)
+- [/solutions/ai-for-customer-service](https://team400.ai/solutions/ai-for-customer-service)
+- [/solutions/ai-for-business-operations](https://team400.ai/solutions/ai-for-business-operations)
+- [/solutions/ai-for-business-intelligence](https://team400.ai/solutions/ai-for-business-intelligence)
+- [/solutions/ai-process-automation](https://team400.ai/solutions/ai-process-automation)
+
+## Industries
+- [/industries](https://team400.ai/industries)
+- [/industries/ai-for-healthcare](https://team400.ai/industries/ai-for-healthcare)
+- [/industries/ai-for-financial-services](https://team400.ai/industries/ai-for-financial-services)
+- [/industries/ai-for-manufacturing](https://team400.ai/industries/ai-for-manufacturing)
+- [/industries/ai-for-retail](https://team400.ai/industries/ai-for-retail)
+- [/industries/ai-for-insurance](https://team400.ai/industries/ai-for-insurance)
+- [/industries/ai-for-logistics](https://team400.ai/industries/ai-for-logistics)
+
+## AI Agency
+- [/ai-agency](https://team400.ai/ai-agency)
+- [/ai-agency-sydney](https://team400.ai/ai-agency-sydney)
+- [/ai-agency-melbourne](https://team400.ai/ai-agency-melbourne)
+- [/ai-agency-brisbane](https://team400.ai/ai-agency-brisbane)
+
+## AI Agent Builders
+- [/ai-agent-builders](https://team400.ai/ai-agent-builders)
+- [/ai-agent-builders-sydney](https://team400.ai/ai-agent-builders-sydney)
+- [/ai-agent-builders-melbourne](https://team400.ai/ai-agent-builders-melbourne)
+- [/ai-agent-builders-brisbane](https://team400.ai/ai-agent-builders-brisbane)
+
+## AI Consulting Company
+- [/ai-consulting-company](https://team400.ai/ai-consulting-company)
+- [/ai-consulting-company-sydney](https://team400.ai/ai-consulting-company-sydney)
+- [/ai-consulting-company-melbourne](https://team400.ai/ai-consulting-company-melbourne)
+- [/ai-consulting-company-brisbane](https://team400.ai/ai-consulting-company-brisbane)
+
+## AI Development Company
+- [/ai-development-company](https://team400.ai/ai-development-company)
+- [/ai-development-company-sydney](https://team400.ai/ai-development-company-sydney)
+- [/ai-development-company-melbourne](https://team400.ai/ai-development-company-melbourne)
+- [/ai-development-company-brisbane](https://team400.ai/ai-development-company-brisbane)
+
+## SEO Landing Pages
+- [/ai-agent-development-company](https://team400.ai/ai-agent-development-company)
+- [/ai-automation-company](https://team400.ai/ai-automation-company)
+- [/ai-automation-consulting-company](https://team400.ai/ai-automation-consulting-company)
+- [/ai-consulting-partners-company](https://team400.ai/ai-consulting-partners-company)
+- [/ai-integration-services-company](https://team400.ai/ai-integration-services-company)
+- [/ai-manufacturing-solutions-company](https://team400.ai/ai-manufacturing-solutions-company)
+- [/ai-solutions-architects-company](https://team400.ai/ai-solutions-architects-company)
+- [/ai-strategy-consultants-company](https://team400.ai/ai-strategy-consultants-company)
+- [/ai-strategy-consulting-company](https://team400.ai/ai-strategy-consulting-company)
+- [/enterprise-ai-agents-company](https://team400.ai/enterprise-ai-agents-company)
+- [/machine-learning-company](https://team400.ai/machine-learning-company)
+- [/software-development-company](https://team400.ai/software-development-company)
+
+## AI Consultants (Location)
+- [/ai-consultants-sydney](https://team400.ai/ai-consultants-sydney)
+- [/ai-consultants-melbourne](https://team400.ai/ai-consultants-melbourne)
+- [/ai-consultants-brisbane](https://team400.ai/ai-consultants-brisbane)
+
+## .NET Consultants
+- [/dotnet-consultants](https://team400.ai/dotnet-consultants)
+- [/dotnet-consultants-sydney](https://team400.ai/dotnet-consultants-sydney)
+- [/dotnet-consultants-melbourne](https://team400.ai/dotnet-consultants-melbourne)
+- [/dotnet-consultants-brisbane](https://team400.ai/dotnet-consultants-brisbane)
+
+## React Consultants
+- [/react-consultants](https://team400.ai/react-consultants)
+- [/react-consultants-sydney](https://team400.ai/react-consultants-sydney)
+- [/react-consultants-melbourne](https://team400.ai/react-consultants-melbourne)
+- [/react-consultants-brisbane](https://team400.ai/react-consultants-brisbane)
+
+## Mobile App Developers
+- [/mobile-app-developers](https://team400.ai/mobile-app-developers)
+- [/mobile-app-developers-sydney](https://team400.ai/mobile-app-developers-sydney)
+- [/mobile-app-developers-melbourne](https://team400.ai/mobile-app-developers-melbourne)
+- [/mobile-app-developers-brisbane](https://team400.ai/mobile-app-developers-brisbane)
+
+## Blog
+- [/blog](https://team400.ai/blog)
+- [/blog/2025-02-ai-agents-customer-service](https://team400.ai/blog/2025-02-ai-agents-customer-service)
+- [/blog/2025-02-ai-consulting-sydney-guide](https://team400.ai/blog/2025-02-ai-consulting-sydney-guide)
+- [/blog/2025-02-ai-healthcare-use-cases-2026](https://team400.ai/blog/2025-02-ai-healthcare-use-cases-2026)
+- [/blog/2025-02-ai-strategy-first-steps](https://team400.ai/blog/2025-02-ai-strategy-first-steps)
+- [/blog/2025-02-what-is-ai-agent](https://team400.ai/blog/2025-02-what-is-ai-agent)
+- [/blog/2025-03-ai-agency-melbourne-choosing](https://team400.ai/blog/2025-03-ai-agency-melbourne-choosing)
+- [/blog/2025-03-ai-agent-use-cases](https://team400.ai/blog/2025-03-ai-agent-use-cases)
+- [/blog/2025-03-ai-banking-use-cases](https://team400.ai/blog/2025-03-ai-banking-use-cases)
+- [/blog/2025-03-building-ai-agents-enterprise](https://team400.ai/blog/2025-03-building-ai-agents-enterprise)
+- [/blog/2025-03-offline-first-pwa](https://team400.ai/blog/2025-03-offline-first-pwa)
+- [/blog/2025-04-ai-consultants-brisbane-growth](https://team400.ai/blog/2025-04-ai-consultants-brisbane-growth)
+- [/blog/2025-04-ai-manufacturing-practical-guide](https://team400.ai/blog/2025-04-ai-manufacturing-practical-guide)
+- [/blog/2025-04-ai-roi-measurement](https://team400.ai/blog/2025-04-ai-roi-measurement)
+- [/blog/2025-04-conversational-ai-design](https://team400.ai/blog/2025-04-conversational-ai-design)
+- [/blog/2025-04-dotnet-azure-enterprise](https://team400.ai/blog/2025-04-dotnet-azure-enterprise)
+- [/blog/2025-05-ai-agent-development-process](https://team400.ai/blog/2025-05-ai-agent-development-process)
+- [/blog/2025-05-ai-development-sydney-enterprise](https://team400.ai/blog/2025-05-ai-development-sydney-enterprise)
+- [/blog/2025-05-ai-retail-personalisation](https://team400.ai/blog/2025-05-ai-retail-personalisation)
+- [/blog/2025-05-implementing-ai-business](https://team400.ai/blog/2025-05-implementing-ai-business)
+- [/blog/2025-05-llm-powered-agents](https://team400.ai/blog/2025-05-llm-powered-agents)
+- [/blog/2025-05-react-native-enterprise](https://team400.ai/blog/2025-05-react-native-enterprise)
+- [/blog/2025-06-ai-agent-builders-melbourne](https://team400.ai/blog/2025-06-ai-agent-builders-melbourne)
+- [/blog/2025-06-ai-agents-field-service](https://team400.ai/blog/2025-06-ai-agents-field-service)
+- [/blog/2025-06-ai-business-intelligence](https://team400.ai/blog/2025-06-ai-business-intelligence)
+- [/blog/2025-06-ai-insurance-claims](https://team400.ai/blog/2025-06-ai-insurance-claims)
+- [/blog/2025-06-ai-training-teams](https://team400.ai/blog/2025-06-ai-training-teams)
+- [/blog/2025-06-banking-app-security](https://team400.ai/blog/2025-06-banking-app-security)
+- [/blog/2025-07-ai-consulting-brisbane-industries](https://team400.ai/blog/2025-07-ai-consulting-brisbane-industries)
+- [/blog/2025-07-ai-governance-compliance](https://team400.ai/blog/2025-07-ai-governance-compliance)
+- [/blog/2025-07-ai-logistics-supply-chain](https://team400.ai/blog/2025-07-ai-logistics-supply-chain)
+- [/blog/2025-07-autonomous-ai-agents](https://team400.ai/blog/2025-07-autonomous-ai-agents)
+- [/blog/2025-07-chatgpt-business-use-cases](https://team400.ai/blog/2025-07-chatgpt-business-use-cases)
+- [/blog/2025-07-field-service-mobile-apps](https://team400.ai/blog/2025-07-field-service-mobile-apps)
+- [/blog/2025-08-ai-agency-sydney-startups](https://team400.ai/blog/2025-08-ai-agency-sydney-startups)
+- [/blog/2025-08-ai-agent-integration](https://team400.ai/blog/2025-08-ai-agent-integration)
+- [/blog/2025-08-ai-proof-of-concept](https://team400.ai/blog/2025-08-ai-proof-of-concept)
+- [/blog/2025-08-ai-real-estate-guide](https://team400.ai/blog/2025-08-ai-real-estate-guide)
+- [/blog/2025-08-ai-small-business-guide](https://team400.ai/blog/2025-08-ai-small-business-guide)
+- [/blog/2025-08-data-analytics-platforms](https://team400.ai/blog/2025-08-data-analytics-platforms)
+- [/blog/2025-09-ai-accounting-firms](https://team400.ai/blog/2025-09-ai-accounting-firms)
+- [/blog/2025-09-ai-adoption-barriers](https://team400.ai/blog/2025-09-ai-adoption-barriers)
+- [/blog/2025-09-ai-agent-builders-brisbane](https://team400.ai/blog/2025-09-ai-agent-builders-brisbane)
+- [/blog/2025-09-conversational-ai-enterprise](https://team400.ai/blog/2025-09-conversational-ai-enterprise)
+- [/blog/2025-09-dotnet-8-microservices](https://team400.ai/blog/2025-09-dotnet-8-microservices)
+- [/blog/2025-09-enterprise-ai-use-cases](https://team400.ai/blog/2025-09-enterprise-ai-use-cases)
+- [/blog/2025-09-multi-agent-systems](https://team400.ai/blog/2025-09-multi-agent-systems)
+- [/blog/2025-10-ai-agent-monitoring](https://team400.ai/blog/2025-10-ai-agent-monitoring)
+- [/blog/2025-10-ai-agents-document-processing](https://team400.ai/blog/2025-10-ai-agents-document-processing)
+- [/blog/2025-10-ai-development-melbourne-fintech](https://team400.ai/blog/2025-10-ai-development-melbourne-fintech)
+- [/blog/2025-10-ai-for-business-leaders](https://team400.ai/blog/2025-10-ai-for-business-leaders)
+- [/blog/2025-10-enterprise-mobile-ux](https://team400.ai/blog/2025-10-enterprise-mobile-ux)
+- [/blog/2025-10-generative-ai-business](https://team400.ai/blog/2025-10-generative-ai-business)
+- [/blog/2025-10-machine-learning-use-cases-industry](https://team400.ai/blog/2025-10-machine-learning-use-cases-industry)
+- [/blog/2025-11-ai-agency-brisbane-transform](https://team400.ai/blog/2025-11-ai-agency-brisbane-transform)
+- [/blog/2025-11-ai-agents-vs-automation](https://team400.ai/blog/2025-11-ai-agents-vs-automation)
+- [/blog/2025-11-ai-consultants-sydney-roi](https://team400.ai/blog/2025-11-ai-consultants-sydney-roi)
+- [/blog/2025-11-ai-consulting-companies-guide](https://team400.ai/blog/2025-11-ai-consulting-companies-guide)
+- [/blog/2025-11-ai-for-smes](https://team400.ai/blog/2025-11-ai-for-smes)
+- [/blog/2025-11-digital-transformation-logistics](https://team400.ai/blog/2025-11-digital-transformation-logistics)
+- [/blog/2025-11-voice-ai-agents](https://team400.ai/blog/2025-11-voice-ai-agents)
+- [/blog/2025-12-ai-agent-builders-guide](https://team400.ai/blog/2025-12-ai-agent-builders-guide)
+- [/blog/2025-12-ai-trends-2026](https://team400.ai/blog/2025-12-ai-trends-2026)
+- [/blog/2025-12-custom-ai-solutions](https://team400.ai/blog/2025-12-custom-ai-solutions)
+- [/blog/2025-12-power-bi-ai](https://team400.ai/blog/2025-12-power-bi-ai)
+- [/blog/2025-12-react-server-components](https://team400.ai/blog/2025-12-react-server-components)
+- [/blog/2025-12-year-in-review-ai](https://team400.ai/blog/2025-12-year-in-review-ai)
+- [/blog/2026-01-ai-adoption-playbook](https://team400.ai/blog/2026-01-ai-adoption-playbook)
+- [/blog/2026-01-ai-agent-architecture](https://team400.ai/blog/2026-01-ai-agent-architecture)
+- [/blog/2026-01-ai-business-operations-2027](https://team400.ai/blog/2026-01-ai-business-operations-2027)
+- [/blog/2026-01-choosing-mobile-dev-partner](https://team400.ai/blog/2026-01-choosing-mobile-dev-partner)
+- [/blog/2026-01-openai-business-use-cases](https://team400.ai/blog/2026-01-openai-business-use-cases)
+- [/blog/2026-01-ssg-on-cloudflare-pages](https://team400.ai/blog/2026-01-ssg-on-cloudflare-pages)
+
+---
+
+**Total Pages:** 169
